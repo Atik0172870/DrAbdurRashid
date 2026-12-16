@@ -46,20 +46,22 @@ export default function Chambers() {
           {chambers.map((c, i) => (
             <article
               key={c.id}
-              className={`card chamber ${i === active ? 'chamber--active' : ''}`}
+              className={`card chamber ${i === active ? 'chamber--active' : ''} ${c.isDemo ? 'chamber--soon' : ''}`}
               onClick={() => goTo(i)}
               aria-current={i === active}
             >
-              <div className="chamber__top">
-                <span className="chamber__num">Chamber {i + 1}</span>
-                {c.isDemo ? <span className="tag">Coming soon</span> : <span className="tag tag--open"><span className="dot" /> Open</span>}
-              </div>
-              <h3>{c.name}</h3>
-              <p className="bn chamber__bn">{c.nameBn}</p>
+              <header className="chamber__head">
+                <div className="chamber__top">
+                  <span className="chamber__num">Chamber {i + 1}</span>
+                  {c.isDemo ? <span className="tag">Coming soon</span> : <span className="tag tag--open"><span className="dot" /> Open</span>}
+                </div>
+                <h3>{c.name}</h3>
+                <p className="bn chamber__bn">{c.nameBn}</p>
+              </header>
               <ul className="chamber__info">
                 <li><span className="chamber__ico"><Icon name="pin" size={17} /></span><span>{c.floor}, {c.address}<br /><span className="bn muted">{c.addressBn}</span></span></li>
                 <li><span className="chamber__ico"><Icon name="calendar" size={17} /></span><span>{c.days}</span></li>
-                <li><span className="chamber__ico"><Icon name="clock" size={17} /></span><span><strong>{c.time}</strong><br /><span className="bn muted">{c.timeBn}</span></span></li>
+                <li className="chamber__time"><span className="chamber__ico"><Icon name="clock" size={17} /></span><span><strong>{c.time}</strong><br /><span className="bn muted">{c.timeBn}</span></span></li>
               </ul>
               <div className="chamber__actions">
                 <a className="btn btn--primary btn--sm" href={telLink(c.phone)} onClick={(e) => e.stopPropagation()}>

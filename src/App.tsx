@@ -5,7 +5,7 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Services from './components/Services';
 import Chambers from './components/Chambers';
-import Credentials from './components/Credentials';
+// import Credentials from './components/Credentials';
 import Appointment from './components/Appointment';
 import Contact from './components/Contact';
 import Faq from './components/Faq';

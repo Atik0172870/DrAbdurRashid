@@ -1,5 +1,6 @@
 import { data, mapLink, telLink, whatsappLink } from '../data';
 import Icon from './Icon';
+import KidneyArt from './KidneyArt';
 import NavLink from './NavLink';
 
 export default function Hero() {
@@ -19,6 +20,7 @@ export default function Hero() {
         <div className="hero__photo">
           <div className="hero__photo-ring">
             <img src={doctor.photo} alt={doctor.name} width={600} height={600} fetchPriority="high" />
+            <span className="hero__kidney"><KidneyArt size="100%" cut /></span>
           </div>
           <span className="hero__online"><span className="dot" /> Available for appointment</span>
           <div className="hero__badge">

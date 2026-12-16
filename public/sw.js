@@ -1,5 +1,5 @@
 // Simple offline support: pages load from network when online, from cache when offline.
-const CACHE = 'kda-v1';
+const CACHE = 'kda-v2';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './images/doctor.jpg'])).then(() => self.skipWaiting()));
 });

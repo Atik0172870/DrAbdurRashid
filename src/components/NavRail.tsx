@@ -2,6 +2,7 @@ import { data, telLink } from '../data';
 import { sections } from '../nav';
 import { useInstallPrompt } from '../hooks/useInstallPrompt';
 import Icon from './Icon';
+import KidneyArt from './KidneyArt';
 import NavLink from './NavLink';
 
 /** Tablet navigation rail (vertical bar on the left, like tablet apps). */
@@ -9,7 +10,7 @@ export default function NavRail({ active }: { active: string }) {
   const install = useInstallPrompt();
   return (
     <aside className="rail" aria-label="Sections">
-      <NavLink id="top" className="rail__logo"><Icon name="kidney" size={24} /></NavLink>
+      <NavLink id="top" className="rail__logo"><KidneyArt size={36} /></NavLink>
       <nav className="rail__items">
         {sections.map((s) => (
           <NavLink key={s.id} id={s.id} current={active === s.id} className={`rail__item ${active === s.id ? 'is-active' : ''}`}>

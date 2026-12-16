@@ -1,5 +1,6 @@
 import { data, telLink, whatsappLink } from '../data';
 import Icon from './Icon';
+import KidneyArt from './KidneyArt';
 
 export default function Footer() {
   const { site, doctor, contact, chambers } = data;
@@ -7,6 +8,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__grid">
         <div>
+          <span className="footer__logo"><KidneyArt size={40} cut /></span>
           <h3>{site.name}</h3>
           <p className="bn">{site.nameBn}</p>
           <p>{doctor.name}<br />{doctor.degrees.map((d) => d.title).join(', ')}</p>

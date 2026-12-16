@@ -3,6 +3,7 @@ import { data, telLink, whatsappLink } from '../data';
 import { sections } from '../nav';
 import { useInstallPrompt } from '../hooks/useInstallPrompt';
 import Icon from './Icon';
+import KidneyArt from './KidneyArt';
 import NavLink from './NavLink';
 
 const desktopLinks = sections.filter((s) => ['about', 'services', 'chambers', 'appointment', 'contact', 'faq'].includes(s.id));
@@ -24,7 +25,7 @@ export default function Header({ active }: { active: string }) {
     <header className={`appbar ${scrolled ? 'appbar--scrolled' : ''}`}>
       <div className="container appbar__inner">
         <NavLink id="top" className="brand">
-          <span className="brand__logo"><Icon name="kidney" size={22} /></span>
+          <span className="brand__logo"><KidneyArt size={32} /></span>
           <span className="brand__text">
             <span className="brand__name">{site.name}</span>
             <span className="brand__sub">{doctor.name}</span>
