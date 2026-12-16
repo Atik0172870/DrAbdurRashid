@@ -93,7 +93,9 @@ main, .footer { margin-left: var(--rail); }
 .appbar--scrolled { box-shadow: 0 6px 24px -14px rgba(0, 0, 0, .35); background: var(--glass-bar); }
 .appbar__inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: var(--appbar); }
 .brand { display: flex; align-items: center; gap: .7rem; min-width: 0; }
-.brand__logo { width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center; background: #fff; flex-shrink: 0; }
+.brand__logo { width: 44px; height: 44px; display: grid; place-items: center; flex-shrink: 0; }
+/* Kidney icons sit directly on the page: no tile, no border */
+.brand__logo svg, .rail__logo svg, .footer__logo svg { width: 100%; height: 100%; }
 .brand__text { min-width: 0; }
 .brand__name { display: block; font-weight: 700; color: #fff; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .brand__sub { display: block; font-size: .74rem; color: rgba(255, 255, 255, .72); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -118,8 +120,8 @@ main, .footer { margin-left: var(--rail); }
 .hero__photo { position: relative; justify-self: center; order: 2; display: flex; flex-direction: column; align-items: center; }
 .hero__photo-ring { position: relative; width: min(380px, 78vw); aspect-ratio: 1; border-radius: 50%; padding: 9px; background: conic-gradient(from 200deg, #a3122a, #e0707c, var(--yellow), #a3122a); box-shadow: var(--shadow); }
 .hero__photo-ring img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; border: 6px solid #fff; background: #fff; }
-.hero__kidney { position: absolute; right: -3%; bottom: 3%; width: 33%; aspect-ratio: 1; padding: 4%; border-radius: 50%; background: radial-gradient(circle at 35% 25%, #fff, var(--accent-soft)); border: 4px solid #fff; box-shadow: var(--shadow); display: grid; place-items: center; }
-.hero__online { position: absolute; top: 6%; right: -4%; display: inline-flex; align-items: center; gap: .45rem; background: #fff; color: var(--whatsapp); font-size: .78rem; font-weight: 600; padding: .45rem .8rem; border-radius: 999px; box-shadow: var(--shadow); }
+.hero__kidney { position: absolute; right: -6%; bottom: 1%; width: 36%; aspect-ratio: 1; display: grid; place-items: center; filter: drop-shadow(0 8px 12px rgba(0, 0, 0, .45)); }
+.hero__online { position: absolute; top:-4%; display: inline-flex; align-items: center; gap: .45rem; background: #fff; color: var(--whatsapp); font-size: .78rem; font-weight: 600; padding: .45rem .8rem; border-radius: 999px; box-shadow: var(--shadow); }
 .hero__online .dot { animation: blink 1.6s infinite; }
 .hero__badge { position: absolute; bottom: -3%; left: -14%; display: flex; align-items: center; gap: .55rem; background: #fff; padding: .7rem 1rem; border-radius: 14px; box-shadow: var(--shadow); font-size: .8rem; font-weight: 600; max-width: 260px; color: var(--primary-dark); line-height: 1.35; }
 .hero__badge svg { color: var(--accent); flex-shrink: 0; }
@@ -154,6 +156,8 @@ main, .footer { margin-left: var(--rail); }
 .degree-list li:last-child { border: 0; }
 .degree-list__badge { min-width: 60px; height: 40px; padding: 0 .55rem; border-radius: 10px; display: inline-grid; place-items: center; background: var(--primary-grad); color: #fff; font-weight: 700; font-size: .8rem; flex-shrink: 0; }
 .degree-list__badge--alt { background: var(--accent-soft); color: var(--accent); }
+.degree-list__badge--kidney { background: none; }
+.degree-list__badge--kidney svg { width: 40px; height: 40px; }
 
 /* ---------- Services ---------- */
 .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
@@ -324,7 +328,7 @@ main, .footer { margin-left: var(--rail); }
 /* ---------- Footer ---------- */
 .footer { background: linear-gradient(180deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, 0) 90px), linear-gradient(135deg, #1d1517, #0b0708 60%, #2a0a10); border-top: 3px solid var(--primary); color: #eddcdf; padding: 3.5rem 0 1.5rem; }
 .footer__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; }
-.footer__logo { width: 60px; height: 60px; border-radius: 18px; display: grid; place-items: center; background: #fff; margin-bottom: 1rem; }
+.footer__logo { width: 68px; height: 68px; display: grid; place-items: center; margin-bottom: 1rem; }
 .footer h3 { color: #fff; }
 .footer h4 { color: var(--yellow); }
 .footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; font-size: .92rem; }
@@ -353,7 +357,7 @@ main, .footer { margin-left: var(--rail); }
   .topnav { display: none; }
 
   .rail { display: flex; flex-direction: column; align-items: center; position: fixed; z-index: 55; left: 0; top: 0; bottom: 0; width: var(--rail); background: linear-gradient(90deg, rgba(255, 255, 255, .15) 0%, rgba(255, 255, 255, .04) 49%, rgba(255, 255, 255, 0) 51%), #120c0d; border-right: 1px solid var(--glass-edge); padding: calc(.9rem + env(safe-area-inset-top, 0px)) 0 1rem; gap: .5rem; }
-  .rail__logo { width: 48px; height: 48px; border-radius: 15px; display: grid; place-items: center; background: #fff; margin-bottom: .6rem; flex-shrink: 0; }
+  .rail__logo { width: 54px; height: 54px; display: grid; place-items: center; margin-bottom: .6rem; flex-shrink: 0; }
   .rail__items { display: flex; flex-direction: column; gap: .15rem; overflow-y: auto; flex: 1; width: 100%; align-items: center; scrollbar-width: none; }
   .rail__items::-webkit-scrollbar { display: none; }
   .rail__item { display: flex; flex-direction: column; align-items: center; gap: .2rem; padding: .3rem 0; width: 100%; border: 0; background: none; cursor: pointer; color: rgba(255, 255, 255, .78); font-size: .7rem; font-weight: 600; }
@@ -407,7 +411,7 @@ main, .footer { margin-left: var(--rail); }
 
   /* App bar */
   .appbar { box-shadow: 0 4px 18px -8px rgba(0, 0, 0, .6); }
-  .brand__logo { width: 38px; height: 38px; border-radius: 12px; background: #fff; }
+  .brand__logo { width: 42px; height: 42px; }
   .brand__name { color: #fff; font-size: .98rem; }
   .brand__sub { color: rgba(255, 255, 255, .75); font-size: .7rem; }
   .appbar__call { width: 42px; height: 42px; padding: 0; background: #fff; color: var(--primary); box-shadow: none; }

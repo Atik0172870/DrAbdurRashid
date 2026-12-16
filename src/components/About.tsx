@@ -19,7 +19,7 @@ export default function About() {
             {doctor.degrees.map((d) => (
               <li key={d.title}><span className="degree-list__badge">{d.title}</span><span>{d.detail}</span></li>
             ))}
-            <li><span className="degree-list__badge degree-list__badge--alt"><KidneyArt size={26} /></span><span>{doctor.speciality}</span></li>
+            <li><span className="degree-list__badge degree-list__badge--kidney"><KidneyArt size={26} /></span><span>{doctor.speciality}</span></li>
             {doctor.institutions.map((i) => (
               <li key={i}><span className="degree-list__badge degree-list__badge--alt"><Icon name="hospital" size={16} /></span><span>{i}</span></li>
             ))}
