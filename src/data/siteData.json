@@ -1,0 +1,165 @@
+{
+  "_help": "Edit this file to change any text, number, link or chamber on the website. Keys starting with '_' are notes and are ignored by the site.",
+
+  "site": {
+    "name": "Kidney & Dialysis Aid",
+    "nameBn": "কিডনি ও ডায়ালাইসিস এইড",
+    "tagline": "Treatment of Kidney Diseases & Dialysis Access Surgery",
+    "description": "Expert care for kidney diseases. Creation of A/V Fistula (including complicated cases) and any type of Permanent (Perm) Catheter, Jugular Catheter, Femoral Catheter and CAPD for dialysis patients.",
+    "bismillah": "বিসমিল্লাহির রাহমানির রাহীম"
+  },
+
+  "doctor": {
+    "name": "Dr. Md. Abdur Rashid",
+    "nameBn": "ডাঃ মোঃ আবদুর রশিদ",
+    "photo": "images/doctor.jpg",
+    "speciality": "Medicine, Kidney & Urology",
+    "degrees": [
+      { "title": "MBBS", "detail": "Dhaka Medical College (DMC)" },
+      { "title": "PGT", "detail": "Kidney & Medicine" },
+      { "title": "MS", "detail": "Urology (Course)" }
+    ],
+    "institutions": [
+      "National Institute of Kidney Diseases & Urology (Ex)"
+    ],
+    "about": [
+      "Dr. Md. Abdur Rashid is a kidney and dialysis specialist with training in Medicine, Kidney and Urology. He served at the National Institute of Kidney Diseases & Urology (NIKDU), Dhaka.",
+      "He treats all kinds of kidney diseases and is experienced in dialysis access surgery — creating A/V Fistula, including complicated cases, and placing any type of Permanent (Perm) Catheter, Jugular Catheter, Femoral Catheter and CAPD."
+    ],
+    "highlights": [
+      { "value": "3", "label": "Chambers" },
+      { "value": "A/V", "label": "Fistula Specialist" },
+      { "value": "NIKDU", "label": "Ex Institute" }
+    ]
+  },
+
+  "contact": {
+    "_help": "phone/whatsapp: full international number with + and country code, no spaces.",
+    "phone": "+8801731517205",
+    "phoneDisplay": "01731-517205",
+    "whatsapp": "+8801731517205",
+    "whatsappDisplay": "+880 1731-517205",
+    "whatsappGreeting": "Assalamu Alaikum Doctor, I would like to get an appointment.",
+    "email": "dr.rashidv1@gmail.com",
+    "_facebookHelp": "Replace these three links with the doctor's real Facebook profile, Facebook page and Messenger (https://m.me/<page-or-profile-username>) links.",
+    "facebookProfile": "https://www.facebook.com/",
+    "facebookPage": "https://www.facebook.com/search/top?q=Kidney%20%26%20Dialysis%20Aid",
+    "messenger": "https://m.me/"
+  },
+
+  "services": [
+    {
+      "icon": "kidney",
+      "title": "Kidney Disease Treatment",
+      "titleBn": "কিডনি রোগের চিকিৎসা",
+      "description": "Diagnosis and treatment of acute and chronic kidney disease, kidney failure, protein in urine, high creatinine and related conditions."
+    },
+    {
+      "icon": "fistula",
+      "title": "A/V Fistula",
+      "titleBn": "এ/ভি ফিস্টুলা",
+      "description": "Creation of Arterio-Venous Fistula for long-term hemodialysis — including complicated cases."
+    },
+    {
+      "icon": "catheter",
+      "title": "Perm (Permanent) Catheter",
+      "titleBn": "পার্ম ক্যাথেটার",
+      "description": "Placement of any type of tunnelled permanent catheter for patients who need long-term dialysis access."
+    },
+    {
+      "icon": "jugular",
+      "title": "Jugular Catheter",
+      "titleBn": "জুগুলার ক্যাথেটার",
+      "description": "Internal jugular venous catheter insertion for urgent and temporary dialysis."
+    },
+    {
+      "icon": "femoral",
+      "title": "Femoral Catheter",
+      "titleBn": "ফিমোরাল ক্যাথেটার",
+      "description": "Femoral venous catheter placement for emergency dialysis access."
+    },
+    {
+      "icon": "capd",
+      "title": "CAPD",
+      "titleBn": "সিএপিডি",
+      "description": "Continuous Ambulatory Peritoneal Dialysis catheter placement — dialysis at home with training and follow-up."
+    }
+  ],
+
+  "chambers": [
+    {
+      "id": "al-razi",
+      "isDemo": false,
+      "name": "Al Razi Hospital",
+      "nameBn": "আল রাজী হাসপাতাল",
+      "floor": "3rd Floor",
+      "address": "Farmgate Bus Stand, Dhaka",
+      "addressBn": "ফার্মগেট বাসস্ট্যান্ড, ঢাকা",
+      "days": "Please call to confirm days",
+      "time": "8:30 AM – 12:00 PM",
+      "timeBn": "সকাল ৮:৩০টা থেকে দুপুর ১২টা পর্যন্ত",
+      "phone": "+8801731517205",
+      "phoneDisplay": "01731-517205",
+      "mapQuery": "Al Razi Hospital, Farmgate, Dhaka"
+    },
+    {
+      "id": "chamber-2",
+      "isDemo": true,
+      "name": "Chamber Two (Demo Hospital)",
+      "nameBn": "চেম্বার ২ (ডেমো)",
+      "floor": "2nd Floor",
+      "address": "Demo Road, Dhaka",
+      "addressBn": "ডেমো রোড, ঢাকা",
+      "days": "Saturday – Thursday",
+      "time": "4:00 PM – 7:00 PM",
+      "timeBn": "বিকাল ৪টা থেকে সন্ধ্যা ৭টা পর্যন্ত",
+      "phone": "+8801731517205",
+      "phoneDisplay": "01731-517205",
+      "mapQuery": "Dhaka, Bangladesh"
+    },
+    {
+      "id": "chamber-3",
+      "isDemo": true,
+      "name": "Chamber Three (Demo Diagnostic Center)",
+      "nameBn": "চেম্বার ৩ (ডেমো)",
+      "floor": "Ground Floor",
+      "address": "Demo Area, Dhaka",
+      "addressBn": "ডেমো এলাকা, ঢাকা",
+      "days": "Friday",
+      "time": "10:00 AM – 1:00 PM",
+      "timeBn": "সকাল ১০টা থেকে দুপুর ১টা পর্যন্ত",
+      "phone": "+8801731517205",
+      "phoneDisplay": "01731-517205",
+      "mapQuery": "Dhaka, Bangladesh"
+    }
+  ],
+
+  "credentials": [
+    {
+      "image": "images/visiting-card.jpg",
+      "title": "Visiting Card",
+      "caption": "Qualifications, operations and chamber details"
+    }
+  ],
+
+  "faqs": [
+    {
+      "q": "How do I get an appointment?",
+      "a": "Call or WhatsApp 01731-517205, or fill in the appointment form on this page — it sends your request straight to the doctor's WhatsApp."
+    },
+    {
+      "q": "What is an A/V Fistula and why is it needed?",
+      "a": "An A/V Fistula joins an artery and a vein in the arm so that the vein becomes strong enough for repeated hemodialysis. It is the safest and longest-lasting dialysis access."
+    },
+    {
+      "q": "What should I bring to the chamber?",
+      "a": "Please bring your previous prescriptions, recent blood tests (creatinine, electrolytes, CBC), ultrasound reports and a list of current medicines."
+    },
+    {
+      "q": "Is CAPD possible at home?",
+      "a": "Yes. CAPD lets patients do dialysis at home. After catheter placement the patient and family are trained to perform the exchanges safely."
+    }
+  ],
+
+  "notice": "In an emergency, please go to the nearest hospital emergency department immediately."
+}
