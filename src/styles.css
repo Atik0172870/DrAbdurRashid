@@ -33,7 +33,7 @@
   --rail: 0px;
   --bottomnav: 0px;
   --safe-b: env(safe-area-inset-bottom, 0px);
-  --gutter: 1.25rem;
+  --gutter: clamp(1rem, 3.5vw, 3rem);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -56,7 +56,7 @@ h3 { font-size: 1.12rem; }
 :focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; border-radius: 6px; }
 
 main, .footer { margin-left: var(--rail); }
-.container { width: min(1160px, 100% - var(--gutter) * 2); margin-inline: auto; }
+.container { width: min(1600px, 100% - var(--gutter) * 2); margin-inline: auto; }
 .container--narrow { width: min(820px, 100% - var(--gutter) * 2); }
 .section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
 .section--tint { background: var(--tint); }
@@ -91,7 +91,7 @@ main, .footer { margin-left: var(--rail); }
 /* ---------- App bar (top) ---------- */
 .appbar { position: sticky; top: 0; z-index: 50; background: var(--glass-bar); color: #fff; border-bottom: 1px solid var(--glass-edge); backdrop-filter: saturate(1.6) blur(14px); -webkit-backdrop-filter: saturate(1.6) blur(14px); transition: box-shadow .2s, background .2s; padding-left: var(--rail); padding-top: env(safe-area-inset-top, 0px); }
 .appbar--scrolled { box-shadow: 0 6px 24px -14px rgba(0, 0, 0, .35); background: var(--glass-bar); }
-.appbar__inner { width: min(1600px, 100% - clamp(1rem, 3.5vw, 3rem) * 2); display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: var(--appbar); }
+.appbar__inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: var(--appbar); }
 .brand { display: flex; align-items: center; gap: .7rem; min-width: 0; }
 .brand__logo { width: 44px; height: 44px; display: grid; place-items: center; flex-shrink: 0; }
 /* Kidney icons sit directly on the page: no tile, no border */
