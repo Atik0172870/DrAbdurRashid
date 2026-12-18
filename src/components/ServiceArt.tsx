@@ -47,6 +47,15 @@ const art: Partial<Record<IconName, ReactElement>> = {
     <Tube d="M53 60C51 46 44 40 42 31 38 24 27 36 24 54" c="#faf7f7" w={3.600} hi="#8d7f82" />
     <g transform="translate(24 57)"><CatheterEnds /></g>
   </>,
+  // semi-permanent (mid-term) line: neck vein, short tunnel, exits just under the collarbone
+  semiperm: <>
+    <path d={TORSO} fill={SKIN} stroke={SKIN_EDGE} strokeWidth="1.500" />
+    <path d="M14 40c10 2 20 1 28-2M82 40c-10 2-20 1-28-2" fill="none" stroke={SKIN_EDGE} strokeWidth="1.500" strokeLinecap="round" opacity=".7" />
+    <Tube d="M42 12v18c0 8 6 14 9 26" c={BLUE} w={6} />
+    <Tube d="M44 30C40 34 36 40 34 48" c="#faf7f7" w={3.600} hi="#8d7f82" />
+    <circle cx="39" cy="39" r="2.600" fill="#fff6e9" stroke="#dfc4a4" strokeWidth="1.200" />
+    <g transform="translate(34 50)"><CatheterEnds /></g>
+  </>,
   // short neck line
   jugular: <>
     <path d="M30 4c-2 14 0 20 4 27 2 5 0 10-8 14C13 50 5 57 4 72v24h88V74c-1-14-10-20-21-24-8-3-10-8-9-16L66 4Z" fill={SKIN} stroke={SKIN_EDGE} strokeWidth="1.500" />

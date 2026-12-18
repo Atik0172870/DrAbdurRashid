@@ -161,6 +161,11 @@ main, .footer { margin-left: var(--rail); }
 
 /* ---------- Services ---------- */
 .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+/* Desktop: a lone card on the last row spans the row as a wide card */
+@media (min-width: 1200px) {
+  .service:last-child:nth-child(3n+1) { grid-column: 1 / -1; flex-direction: row; gap: 1.5rem; align-items: center; }
+  .service:last-child:nth-child(3n+1) .service__art { margin: 0; width: 260px; }
+}
 .service { display: flex; flex-direction: column; }
 .service:hover, .chamber:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: #e8d2d6; }
 .service__art { width: 100%; height: 124px; border-radius: 16px; display: flex; align-items: flex-end; justify-content: center; overflow: hidden; margin-bottom: 1.1rem; flex-shrink: 0; background: var(--primary-soft); }
@@ -170,6 +175,7 @@ main, .footer { margin-left: var(--rail); }
 .service--jugular .service__art { background: var(--yellow-soft); }
 .service--femoral .service__art { background: var(--accent-soft); }
 .service--capd .service__art { background: #e6f4fc; }
+.service--semiperm .service__art { background: #f1edee; }
 
 /* Kidney treatment: the lead service, with the anatomical illustration */
 .service-feature { grid-column: span 2; grid-row: span 2; display: grid; grid-template-columns: .85fr 1.15fr; gap: 1rem; align-items: center; padding: 2rem; border: 0; color: #fff; background: linear-gradient(125deg, rgba(255, 255, 255, .13) 0%, rgba(255, 255, 255, .03) 42%, rgba(255, 255, 255, 0) 42.2%), radial-gradient(circle at 72% 45%, #6f5a5e 0%, #2c1d20 42%, #0d090a 100%); box-shadow: var(--shadow); overflow: hidden; }

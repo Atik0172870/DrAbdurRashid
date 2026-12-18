@@ -58,7 +58,7 @@ export interface SiteData {
 }
 
 export type IconName =
-  | 'kidney' | 'fistula' | 'catheter' | 'jugular' | 'femoral' | 'capd'
+  | 'kidney' | 'fistula' | 'catheter' | 'semiperm' | 'jugular' | 'femoral' | 'capd'
   | 'phone' | 'whatsapp' | 'facebook' | 'messenger' | 'mail' | 'clock'
   | 'pin' | 'calendar' | 'menu' | 'close' | 'check' | 'hospital' | 'grad'
   | 'home' | 'grid' | 'more' | 'user' | 'help' | 'image' | 'chevron' | 'directions'

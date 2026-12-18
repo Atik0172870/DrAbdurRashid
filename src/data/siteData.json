@@ -42,9 +42,9 @@
     "whatsappGreeting": "Assalamu Alaikum Doctor, I would like to get an appointment.",
     "email": "dr.rashidv1@gmail.com",
     "_facebookHelp": "Replace these three links with the doctor's real Facebook profile, Facebook page and Messenger (https://m.me/<page-or-profile-username>) links.",
-    "facebookProfile": "https://www.facebook.com/",
-    "facebookPage": "https://www.facebook.com/search/top?q=Kidney%20%26%20Dialysis%20Aid",
-    "messenger": "https://m.me/"
+    "facebookProfile": "https://www.facebook.com/rashid.mohammad.71653",
+    "facebookPage": "https://www.facebook.com/profile.php?id=61597208766658",
+    "messenger": "https://m.me/61597208766658"
   },
 
   "services": [
@@ -65,6 +65,12 @@
       "title": "Perm (Permanent) Catheter",
       "titleBn": "পার্ম ক্যাথেটার",
       "description": "Placement of any type of tunnelled permanent catheter for patients who need long-term dialysis access."
+    },
+    {
+      "icon": "semiperm",
+      "title": "Semi Perm (Mid-term Catheter)",
+      "titleBn": "সেমি পার্ম (মিড-টার্ম ক্যাথেটার)",
+      "description": "Semi-permanent tunnelled catheter for dialysis over weeks to a few months — for example while an A/V fistula is maturing."
     },
     {
       "icon": "jugular",
@@ -95,42 +101,42 @@
       "floor": "3rd Floor",
       "address": "Farmgate Bus Stand, Dhaka",
       "addressBn": "ফার্মগেট বাসস্ট্যান্ড, ঢাকা",
-      "days": "Please call to confirm days",
-      "time": "8:30 AM – 12:00 PM",
-      "timeBn": "সকাল ৮:৩০টা থেকে দুপুর ১২টা পর্যন্ত",
+      "days": "Saturday – Wednesday",
+      "time": "8:00 AM – 1:00 PM",
+      "timeBn": "শনিবার থেকে বুধবার, সকাল ৮টা থেকে দুপুর ১টা পর্যন্ত",
       "phone": "+8801731517205",
       "phoneDisplay": "01731-517205",
       "mapQuery": "Al Razi Hospital, Farmgate, Dhaka"
     },
     {
-      "id": "chamber-2",
-      "isDemo": true,
-      "name": "Chamber Two (Demo Hospital)",
-      "nameBn": "চেম্বার ২ (ডেমো)",
-      "floor": "2nd Floor",
-      "address": "Demo Road, Dhaka",
-      "addressBn": "ডেমো রোড, ঢাকা",
-      "days": "Saturday – Thursday",
-      "time": "4:00 PM – 7:00 PM",
-      "timeBn": "বিকাল ৪টা থেকে সন্ধ্যা ৭টা পর্যন্ত",
+      "id": "pabna",
+      "isDemo": false,
+      "name": "Pabna Shishu & General Hospital",
+      "nameBn": "পাবনা শিশু ও জেনারেল হাসপাতাল",
+      "floor": "",
+      "address": "Medical Bypass, Pabna (opposite Mansur Ali College)",
+      "addressBn": "মেডিকেল বাইপাস, পাবনা (মনসুর আলী কলেজের সামনে)",
+      "days": "Every Thursday",
+      "time": "2:00 PM – 9:00 PM",
+      "timeBn": "প্রতি বৃহস্পতিবার, বিকাল ২টা থেকে রাত ৯টা পর্যন্ত",
       "phone": "+8801731517205",
       "phoneDisplay": "01731-517205",
-      "mapQuery": "Dhaka, Bangladesh"
+      "mapQuery": "Pabna Shishu & General Hospital, Pabna"
     },
     {
-      "id": "chamber-3",
-      "isDemo": true,
-      "name": "Chamber Three (Demo Diagnostic Center)",
-      "nameBn": "চেম্বার ৩ (ডেমো)",
-      "floor": "Ground Floor",
-      "address": "Demo Area, Dhaka",
-      "addressBn": "ডেমো এলাকা, ঢাকা",
-      "days": "Friday",
-      "time": "10:00 AM – 1:00 PM",
-      "timeBn": "সকাল ১০টা থেকে দুপুর ১টা পর্যন্ত",
+      "id": "uttara-crescent",
+      "isDemo": false,
+      "name": "Uttara Crescent Hospital",
+      "nameBn": "উত্তরা ক্রিসেন্ট হাসপাতাল",
+      "floor": "",
+      "address": "House 21, Road 15, Rabindra Sarani, Uttara, Dhaka 1230",
+      "addressBn": "বাড়ি ২১, রোড ১৫, রবীন্দ্র সরণি, উত্তরা, ঢাকা ১২৩০",
+      "days": "Saturday – Wednesday",
+      "time": "2:00 PM – 9:00 PM",
+      "timeBn": "শনিবার থেকে বুধবার, দুপুর ২টা থেকে রাত ৯টা পর্যন্ত",
       "phone": "+8801731517205",
       "phoneDisplay": "01731-517205",
-      "mapQuery": "Dhaka, Bangladesh"
+      "mapQuery": "Uttara Crescent Hospital, Rabindra Sarani, Uttara, Dhaka 1230"
     }
   ],
 

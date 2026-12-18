@@ -59,7 +59,7 @@ export default function Chambers() {
                 <p className="bn chamber__bn">{c.nameBn}</p>
               </header>
               <ul className="chamber__info">
-                <li><span className="chamber__ico"><Icon name="pin" size={17} /></span><span>{c.floor}, {c.address}<br /><span className="bn muted">{c.addressBn}</span></span></li>
+                <li><span className="chamber__ico"><Icon name="pin" size={17} /></span><span>{c.floor ? `${c.floor}, ` : ''}{c.address}<br /><span className="bn muted">{c.addressBn}</span></span></li>
                 <li><span className="chamber__ico"><Icon name="calendar" size={17} /></span><span>{c.days}</span></li>
                 <li className="chamber__time"><span className="chamber__ico"><Icon name="clock" size={17} /></span><span><strong>{c.time}</strong><br /><span className="bn muted">{c.timeBn}</span></span></li>
               </ul>
